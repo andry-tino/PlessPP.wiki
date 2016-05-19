@@ -24,7 +24,10 @@ Probably the most important part of the project which will determine its usabili
 TODO
 
 ### PowerPoint interoperability
-In order to interface with the PowerPoint presentation, some solutions can be considered.
+In order to interface with the PowerPoint presentation, some solutions can be considered:
+
+- [Office Remote](http://research.microsoft.com/en-us/projects/officeremote/)
+- [Office Add-In](https://dev.office.com/getting-started/addins)
 
 ### Band interoperability
 TODO
