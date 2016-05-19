@@ -19,9 +19,9 @@ The final product SHOULD have the following properties:
 ## Simplifications
 Listing simplifications in order to speed-up prototyping and 1st iteration:
 
-1. [[Single action|#single-action]]
-2. [[Universal gesture|#universal-gesture]]
-3. [[Right-hand only|#right-hand-only]]
+1. [Single action](#single-action)
+2. [Universal gesture](#universal-gesture)
+3. [Right-hand only](#right-hand-only)
 
 ### Single action
 Only one action will be allowed when interacting with the presentation: `next-slide`. Namely, no other actions are allowed like for example: `prev-slide`, `restart`, `go-to-end`, etc.
