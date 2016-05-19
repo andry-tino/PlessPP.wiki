@@ -24,7 +24,7 @@ Probably the most important part of the project which will determine its usabili
 TODO
 
 ### PowerPoint interoperability
-TODO
+In order to interface with the PowerPoint presentation, some solutions can be considered.
 
 ### Band interoperability
 TODO
