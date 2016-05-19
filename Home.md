@@ -4,4 +4,4 @@ Welcome to the _PlessPP_ wiki!
 Find below the available content:
 
 1. About the project
-2. Research
+2. [[Research|Research]]
