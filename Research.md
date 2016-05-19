@@ -28,6 +28,7 @@ In order to interface with the PowerPoint presentation, some solutions can be co
 
 - [Office Remote](http://research.microsoft.com/en-us/projects/officeremote/)
 - [Office Add-In](https://dev.office.com/getting-started/addins)
+  - [Office Add-In platform overview](https://dev.office.com/docs/add-ins/overview/office-add-ins)
 
 ### Band interoperability
 We want to use Microsoft Band in order to have a final system all powered by Microsoft. The choice would be using [Band 2](https://www.microsoft.com/microsoft-band) as it is the latest version.
