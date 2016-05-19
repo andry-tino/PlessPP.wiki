@@ -13,7 +13,12 @@ The project poses a few engineering challenges in order to achieve the objective
 Here, we are going to describe them singularly, describing possible solutions technology-related aspects.
 
 ### Gesture choosing
-Probably the most important part of the project which will determine its usability.
+Probably the most important part of the project which will determine its usability. Choosing the right gesture to advance to the next slide is crucial as it is what _PlessPP_ is all about! The gesture should be chosen by having these questions in mind:
+
+- Is the gesture natural enough for the presenter to perform it in front of his audience?
+- Will the gesture cause disruption in the final presenter's performance on stage?
+- Will the audience recognize the gesture? (They probably should not, according to the _transparency_ requirement)
+- What is the probability that the presenter will perform the gesture during the flow in a moment where he is not willing to change slide? Namely, does the `next-slide` gesture overload other gestures normally used by the presenter (not related to slide change).
 
 ### Gesture detection
 TODO
