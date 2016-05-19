@@ -30,4 +30,13 @@ In order to interface with the PowerPoint presentation, some solutions can be co
 - [Office Add-In](https://dev.office.com/getting-started/addins)
 
 ### Band interoperability
-TODO
+We want to use Microsoft Band in order to have a final system all powered by Microsoft. The choice would be using [Band 2](https://www.microsoft.com/microsoft-band) as it is the latest version.
+
+#### Detecting gestures
+How can the Band help us detect gestures?
+
+- [Features and functions](https://www.microsoft.com/microsoft-band/en-us/support/hardware/band-2-features-and-functions)
+- [Sensors](https://www.microsoft.com/microsoft-band/en-us/support/hardware/sensors)
+
+#### API
+[Band's API](https://developer.microsoftband.com/) should be investigated in order to understand how to interface with it and what limitations we have.
