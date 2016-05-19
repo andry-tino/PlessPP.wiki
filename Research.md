@@ -12,14 +12,14 @@ The project poses a few engineering challenges in order to achieve the objective
 
 Here, we are going to describe them singularly, describing possible solutions technology-related aspects.
 
-## Gesture choosing
+### Gesture choosing
+Probably the most important part of the project which will determine its usability.
+
+### Gesture detection
 TODO
 
-## Gesture detection
+### PowerPoint interoperability
 TODO
 
-## PowerPoint interoperability
-TODO
-
-## Band interoperability
+### Band interoperability
 TODO
