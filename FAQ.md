@@ -5,6 +5,12 @@ Frequently Asked Questions about the project, its usefulness and impact.
 - [Why using the Band (100+ USD) rather than a much more affordable remote controller?](#why-using-the-band-100-usd-rather-than-a-much-more-affordable-remote-controller)
 - [Why not using Kinect?](#why-not-using-kinect)
 
+### Who should use it?
+TODO
+
+### What are the user stories?
+TODO
+
 ### Why using the Band (100+ USD) rather than a much more affordable remote controller?
 The deal is buying a band in order to get rid of the controller. From the functionality standpoint, both systems do the same thing: they change slide. However, _PlessPP_ will add extra benefit in the equation which is: freedom of movements.
 
