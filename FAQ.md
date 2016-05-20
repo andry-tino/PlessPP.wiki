@@ -1,5 +1,7 @@
 Frequently Asked Questions about the project, its usefulness and impact.
 
+- [Who should use it?](#who-should-use-it)
+- [What are the user stories?](#what-are-the-user-stories)
 - [Why using the Band (100+ USD) rather than a much more affordable remote controller?](#why-using-the-band-100-usd-rather-than-a-much-more-affordable-remote-controller)
 - [Why not using Kinect?](#why-not-using-kinect)
 
