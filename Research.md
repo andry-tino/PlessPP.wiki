@@ -21,7 +21,7 @@ Probably the most important part of the project which will determine its usabili
 - What is the probability that the presenter will perform the gesture during the flow in a moment where he is not willing to change slide? Namely, does the `next-slide` gesture overload other gestures normally used by the presenter (not related to slide change).
 
 ### Gesture detection
-TODO
+Azure and Machine Learning services might be a good choice. To investigate.
 
 ### PowerPoint interoperability
 In order to interface with the PowerPoint presentation, some solutions can be considered:
