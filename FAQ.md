@@ -9,4 +9,9 @@ The deal is buying a band in order to get rid of the controller. From the functi
 From another perspective, the system can be thought as made for people who already have a Band. Sure it would be pointless to buy a Band just for changing slides of a presentation. However, since Band is a multi-functional device for doing many different things, it happens to be probable to find individuals already owning a Band who might benefit of the additional functionality offered by _PlessPP_.
 
 ### Why not using Kinect?
-Answer
+[Kinect](https://developer.microsoft.com/windows/kinect) is wrong for many reasons:
+
+- **Over-engineering:** Kinect is a system with a lot more functionalities than those required here. Also, Kinect will capture a lot more than required: the full body + a lot of noise consisting in the environment. Here we need to detect movements of the hand and fore-arm (at most).
+- **Over-engineering (part II):** Kinect will capture an image flow on top of which movement detection is to be performed. The complexity of Motion Recognition over an image stream compared to Gesture Detection over a sequence of simple cinematic/dynamic data (acceleration, rotation, torsion, etc.) is much more (uselessly) challenging.
+- **Noise handling:** Kinect will capture a whole environment exposing systems using it to constraints related to the room. If we adopted Kinect, then we would have issues if the room were dark and the subject not properly exposed. A lot of ambient-related issues would have to be handled.
+- **Inconvenience:** A Band is a device used for everyday task handling like reading email, news, checking stuff and so on. People use the Band in everyday life scenarios, thus requiring a band is not requiring a device to be used only in specific cases. A Kinect does not have this characteristic and is used only in much fewer scenarios involving gaming at most, it is much more restrictive choice.
