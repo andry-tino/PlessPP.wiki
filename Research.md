@@ -27,8 +27,10 @@ Azure and Machine Learning services might be a good choice. To investigate.
 In order to interface with the PowerPoint presentation, some solutions can be considered:
 
 - [Office Remote](http://research.microsoft.com/en-us/projects/officeremote/)
-- [Office Add-In](https://dev.office.com/getting-started/addins)
+- [Office Add-Ins](https://dev.office.com/getting-started/addins)
   - [Office Add-In platform overview](https://dev.office.com/docs/add-ins/overview/office-add-ins)
+  - [PowerPoint Add-in API](http://dev.office.com/powerpoint)
+  - [Office Napa](https://www.napacloudapp.com/)
 
 ### Band interoperability
 We want to use Microsoft Band in order to have a final system all powered by Microsoft. The choice would be using [Band 2](https://www.microsoft.com/microsoft-band) as it is the latest version.
