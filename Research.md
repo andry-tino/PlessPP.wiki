@@ -30,7 +30,7 @@ In order to interface with the PowerPoint presentation, some solutions can be co
 - [Office Add-Ins](https://dev.office.com/getting-started/addins)
   - [Office Add-In platform overview](https://dev.office.com/docs/add-ins/overview/office-add-ins)
   - [PowerPoint Add-in API](http://dev.office.com/powerpoint)
-  - [Office Napa](https://www.napacloudapp.com/)
+  - [Office Napa](https://www.napacloudapp.com/) - Visual Studio Online playground for developing and publishing Office Add-Ins
   - [Office JS API on Git](https://github.com/OfficeDev/office-js-docs)
     - [Office JS API for PowerPoint on Git](https://github.com/OfficeDev/office-js-docs/blob/master/docs/powerpoint/powerpoint-add-ins.md)
   - [Code samples](http://dev.office.com/code-samples#?filters=powerpoint)
