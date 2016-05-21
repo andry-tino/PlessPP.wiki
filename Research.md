@@ -32,6 +32,7 @@ In order to interface with the PowerPoint presentation, some solutions can be co
   - [PowerPoint Add-in API](http://dev.office.com/powerpoint)
   - [Office Napa](https://www.napacloudapp.com/)
   - [Office JS API on Git](https://github.com/OfficeDev/office-js-docs)
+    - [Office JS API for PowerPoint on Git](https://github.com/OfficeDev/office-js-docs/blob/master/docs/powerpoint/powerpoint-add-ins.md)
 
 ### Band interoperability
 We want to use Microsoft Band in order to have a final system all powered by Microsoft. The choice would be using [Band 2](https://www.microsoft.com/microsoft-band) as it is the latest version.
