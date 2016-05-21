@@ -37,6 +37,10 @@ In order to interface with the PowerPoint presentation, some solutions can be co
     - [PowerPoint Office Add-in Sample with Web API](http://dev.office.com/code-samples-detail/5784)
     - [Tutorial: Create a web service for an app for Office using the ASP.NET Web API](http://dev.office.com/docs/add-ins/overview/office-add-ins?product=powerpoint)
 
+Considering it is necessary to interface with Office, following are some useful links to development tools:
+
+- [Office Development Tools for Visual Studio](https://www.visualstudio.com/en-us/features/office-tools-vs.aspx)
+
 ### Band interoperability
 We want to use Microsoft Band in order to have a final system all powered by Microsoft. The choice would be using [Band 2](https://www.microsoft.com/microsoft-band) as it is the latest version.
 
