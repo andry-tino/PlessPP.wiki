@@ -42,9 +42,11 @@ Considering it is necessary to interface with Office, following are some useful 
 
 - [Office Development Tools for Visual Studio](https://www.visualstudio.com/en-us/features/office-tools-vs.aspx)
 
+##### Contacting office add-in from external process
 Following other resources to solve the problem of interoperating with powerPoint:
 
 - [StackOverflow - Exposing a service endpoint from within an Office Add-In](http://stackoverflow.com/questions/37366652/exposing-a-service-endpoint-from-within-an-office-add-in)
+- [OfficeDev on Git - Can I use WebSocket or Socket.io in add-ins?](https://github.com/OfficeDev/office-js-docs/issues/70)
 
 ### Band interoperability
 We want to use Microsoft Band in order to have a final system all powered by Microsoft. The choice would be using [Band 2](https://www.microsoft.com/microsoft-band) as it is the latest version.
