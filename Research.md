@@ -46,6 +46,7 @@ Considering it is necessary to interface with Office, following are some useful 
 Following other resources to solve the problem of interoperating with powerPoint:
 
 - [StackOverflow - Exposing a service endpoint from within an Office Add-In](http://stackoverflow.com/questions/37366652/exposing-a-service-endpoint-from-within-an-office-add-in)
+- [OfficeDev on Git - Possibility to host a service within an Office Add-In](https://github.com/OfficeDev/office-js-docs/issues/236)
 - [OfficeDev on Git - Can I use WebSocket or Socket.io in add-ins?](https://github.com/OfficeDev/office-js-docs/issues/70)
 
 ### Band interoperability
