@@ -54,6 +54,10 @@ Communication technologies to be used inside Office Add-Ins:
 - [WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
 - [Microsoft SignalR](http://www.asp.net/signalr) and [SignalR on Git](https://github.com/SignalR/SignalR)
 
+Office Add-Ins:
+
+- [Office Add-In sideload testing](https://msdn.microsoft.com/en-us/library/office/mt657708.aspx)
+
 ### Band interoperability
 We want to use Microsoft Band in order to have a final system all powered by Microsoft. The choice would be using [Band 2](https://www.microsoft.com/microsoft-band) as it is the latest version.
 
