@@ -49,6 +49,11 @@ Following other resources to solve the problem of interoperating with powerPoint
 - [OfficeDev on Git - Possibility to host a service within an Office Add-In](https://github.com/OfficeDev/office-js-docs/issues/236)
 - [OfficeDev on Git - Can I use WebSocket or Socket.io in add-ins?](https://github.com/OfficeDev/office-js-docs/issues/70)
 
+Communication technologies to be used inside Office Add-Ins:
+
+- [WebSockets](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
+- [Microsoft SignalR](http://www.asp.net/signalr) and [SignalR on Git](https://github.com/SignalR/SignalR)
+
 ### Band interoperability
 We want to use Microsoft Band in order to have a final system all powered by Microsoft. The choice would be using [Band 2](https://www.microsoft.com/microsoft-band) as it is the latest version.
 
