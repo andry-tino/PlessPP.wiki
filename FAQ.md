@@ -4,6 +4,7 @@ Frequently Asked Questions about the project, its usefulness and impact.
 - [What are the user stories?](#what-are-the-user-stories)
 - [Why using the Band (100+ USD) rather than a much more affordable remote controller?](#why-using-the-band-100-usd-rather-than-a-much-more-affordable-remote-controller)
 - [Why not using Kinect?](#why-not-using-kinect)
+- [Why not using one of the already existing products achieving the same result?](#why-not-using-one-of-the-already-existing-products-achieving-the-same-result)
 
 ### Who should use it?
 The system can be used by anyone! However, considering the requirements, the project basically targets these personas:
@@ -29,3 +30,8 @@ From another perspective, the system can be thought as made for people who alrea
 - **Inconvenience:** A Band is a device used for everyday task handling like reading email, news, checking stuff and so on. People use the Band in everyday life scenarios, thus requiring a band is not requiring a device to be used only in specific cases. A Kinect does not have this characteristic and is used only in much fewer scenarios involving gaming at most, it is much more restrictive choice.
 - **Limiting:** A Kinect needs to be deployed in the room and must be in front of the presenter. It complicates the presentation setting-up story.
 - **Limiting (part II):** The presenter would have a limited space where he could perform as he needs to be located in the visual range of the Kinect. This might not be a big deal when the presenter is on a stage, but _PlessPP_ can serve many more scenarios potentially: meetings, briefings held in rooms, classrooms with students and teachers, presentations on the field. A Kinect would make all those scenarios impossible to consider.
+
+### Why not using one of the already existing products achieving the same result?
+There are other products already available in the market achieving the same result. However _Powerless Power Point_ has a different approach. All of the other systems presently out there share one same characteristic: **the all rely on an ad-hoc wearable device**.
+
+Having an ad-hoc device to wear does not solve, in our opinion, the problem of getting rid of the slide change remote controller, as it implies replacing such a device with another one. Microsoft Band is a **multi-purpose device**, engineered to serve its customers for everyday life tasks. Smart watches will soon become more part of our lives as it happened for smartphones, thus they will be used a lot. Since our system relies on a smart watch, we are not asking the user to carry an ad-hoc device for his presentations. When the user needs to give a presentation, he will just set up his Band (already on his wrist) and the presentation!
