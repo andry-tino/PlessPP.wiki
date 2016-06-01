@@ -7,13 +7,13 @@ About the system and functionalities.
 The software allows changing slides in PowerPoint by means of gestures, it achieves it by taking advantage of Microsoft Band 2. This removes the need of presenters (devices like remote controllers connected to a computer) which hinder the person giving the presentation by limiting his body language and breaking the presentation flow.
 
 ### Users
-The system
+The system is meant for everybody.
 
 ## Architecture
 TODO
 
 ### Interfacing with user
-TODO
+Via Microsoft Band 2.
 
 ### Communications
 TODO
